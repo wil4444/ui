@@ -23,7 +23,7 @@ _G.CircleColor = Color3.fromRGB(255, 0, 0)
 _G.CircleTransparency = 0.5
 _G.CircleRadius = 80
 _G.CircleFilled = false
-_G.CircleVisible = true
+_G.CircleVisible = false
 _G.CircleThickness = 1.5
 
 local FOVCircle = Drawing.new("Circle")
